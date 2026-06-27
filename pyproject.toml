@@ -1,0 +1,11 @@
+[project]
+name="grima_catalog_python"
+dependencies = ["cffi"]
+
+[tool.maturin]
+module-name = "grima_catalog_python"
+compatibility = "linux"
+
+[build-system]
+requires = ["maturin>=1.0,<2.0"]
+build-backend = "maturin"
